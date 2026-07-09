@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "type": "end",
+  "properties": {
+    "priority": -2147483648,
+    "fade": {
+      "alwaysOn": true
+    }
+  },
+  "conditions": {
+    "worlds": [
+      "minecraft:the_end"
+    ]
+  }
+}

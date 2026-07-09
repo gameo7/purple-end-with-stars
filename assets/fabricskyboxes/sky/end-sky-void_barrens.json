@@ -1,0 +1,53 @@
+{
+	"schemaVersion": 2,
+    	"priority": 1,
+	"type": "single-sprite-square-textured",
+	"texture":"fabricskyboxes:sky/end-sky-void-barrens.png",
+	"properties": {
+		"changeFog": true,
+		"fogColors": {
+			"red": 0.03,
+			"green": 0.02,
+			"blue": 0.04,
+			"alpha": 1.0
+		},
+		"fade": {
+			"alwaysOn": true,
+			"endFadeIn": 0,
+			"endFadeOut": 0,
+			"startFadeIn": 0,
+			"startFadeOut": 0
+		},
+		"rotation": {
+			"static": [
+				15,
+				0,
+				-18
+			],
+			"axis": [
+				0,
+				0,
+				0
+			],
+			"rotationSpeedX": 0,
+			"rotationSpeedY": 0.7,
+			"rotationSpeedZ": 0
+		}
+	},
+	"blend": {
+		"type": "add"
+	},
+	"conditions": {
+		"worlds": [
+			"minecraft:the_end"
+		],
+		"biomes": [
+			"nullscape:void_barrens"
+		]
+	},
+	"decorations": {
+		"showMoon": false,
+		"showStars": false,
+		"showSun": false
+	}
+}

@@ -1,0 +1,8 @@
+{
+   "targets": 
+	["minecraft:the_end", "minecraft:end_barrens", "minecraft:end_midlands", "minecraft:end_highlands", "nullscape:crystal_peaks", "nullscape:shadowlands", "nullscape:void_barrens"],
+    "sky_color": 0,
+    "fog_color": 10518688,
+    "water_color": 7293657,
+    "water_fog_color": 1574194
+}

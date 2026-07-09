@@ -1,0 +1,30 @@
+{
+    "pack": {
+    "pack_format": 34,
+    	"supported_formats": [15, 64],
+	"min_format": 15,
+	"max_format": 999,
+    "description": [
+            {
+                "text": "Makes The End prettier!",
+                "color": "#fc20fc",
+                "underlined": false
+            },
+            {
+                "text": "\nBy gameo7",
+                "color": "#9c5cf5",
+                "underlined": false
+            },
+            {
+                "text": " | ",
+                "color": "gray",
+                "underlined": false
+            },
+            {
+                "text": "6.29.26",
+                "color": "#70FF00",
+                "underlined": false
+            }
+        ]
+    }
+}

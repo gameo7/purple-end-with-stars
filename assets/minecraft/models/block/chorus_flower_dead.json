@@ -1,0 +1,9 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:block/template_chorus_flower",
+	"textures": {
+		"emissive": "block/chorus_flower_dead_e",
+		"texture": "block/chorus_flower_dead"
+	}
+}

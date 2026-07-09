@@ -1,0 +1,53 @@
+{
+	"schemaVersion": 2,
+    	"priority": 1,
+	"type": "single-sprite-square-textured",
+	"texture":"fabricskyboxes:sky/end-sky-crystal-peaks.png",
+	"properties": {
+		"changeFog": true,
+		"fogColors": {
+			"red": 0.08,
+			"green": 0.05,
+			"blue": 0.09,
+			"alpha": 1.0
+		},
+		"fade": {
+			"alwaysOn": true,
+			"endFadeIn": 0,
+			"endFadeOut": 0,
+			"startFadeIn": 0,
+			"startFadeOut": 0
+		},
+		"rotation": {
+			"static": [
+				15,
+				0,
+				-18
+			],
+			"axis": [
+				0,
+				0,
+				0
+			],
+			"rotationSpeedX": 0,
+			"rotationSpeedY": 0.7,
+			"rotationSpeedZ": 0
+		}
+	},
+	"blend": {
+		"type": "add"
+	},
+	"conditions": {
+		"worlds": [
+			"minecraft:the_end"
+		],
+		"biomes": [
+			"nullscape:crystal_peaks"
+		]
+	},
+	"decorations": {
+		"showMoon": false,
+		"showStars": false,
+		"showSun": false
+	}
+}

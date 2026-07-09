@@ -1,0 +1,14 @@
+{
+    "schemaVersion": 1,
+    "type": "nuit:end",
+    "properties": {
+		"layer": -1,
+		"fade": {
+			"alwaysOn": true
+		}
+	},
+	"conditions": {
+		"worlds": { 
+			"entries": [ "minecraft:the_end" ] }
+  }
+}

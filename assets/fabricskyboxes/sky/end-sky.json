@@ -1,0 +1,56 @@
+{
+	"schemaVersion": 2,
+	"type": "single-sprite-square-textured",
+	"texture":"fabricskyboxes:sky/end-sky.png",
+	"properties": {
+		"changeFog": true,
+		"fogColors": {
+			"red": 0.07,
+			"green": 0.05,
+			"blue": 0.09,
+			"alpha": 1.0
+		},
+		"fade": {
+			"alwaysOn": true,
+			"endFadeIn": 0,
+			"endFadeOut": 0,
+			"startFadeIn": 0,
+			"startFadeOut": 0
+		},
+		"rotation": {
+			"static": [
+				15,
+				0,
+				-18
+			],
+			"axis": [
+				0,
+				0,
+				0
+			],
+			"rotationSpeedX": 0,
+			"rotationSpeedY": 0.7,
+			"rotationSpeedZ": 0
+		}
+	},
+	"blend": {
+		"type": "add"
+	},
+	"conditions": {
+		"worlds": [
+			"minecraft:the_end"
+		],
+		"biomes": [
+			"minecraft:the_end",
+			"minecraft:end_barrens",
+			"minecraft:end_highlands",
+			"minecraft:end_midlands",
+			"minecraft:small_end_islands"
+		]
+	},
+	"decorations": {
+		"showMoon": false,
+		"showStars": false,
+		"showSun": false
+	}
+}
